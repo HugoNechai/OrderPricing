@@ -1,0 +1,73 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+publish/
+
+# .NET and NuGet files
+*.user
+*.suo
+*.userprefs
+*.nupkg
+*.snupkg
+*.cache
+*.dll
+*.pdb
+*.exe
+packages/
+
+# Test results
+TestResults/
+TestResultsFinal/
+*.trx
+*.coverage
+*.coveragexml
+coverage.cobertura.xml
+
+# Code coverage reports
+CoverageReport/
+CoverageReportCurrent/
+CoverageReportFinal/
+
+# Mutation testing reports
+StrykerOutput/
+
+# Visual Studio
+.vs/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+_ReSharper*/
+*.DotSettings.user
+
+# macOS files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Local settings and secrets
+.env
+.env.*
+!.env.example
+secrets.json
+appsettings.Local.json
+*.pfx
+*.p12
+*.key
